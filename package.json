@@ -1,0 +1,21 @@
+{
+  "name": "ticketing-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Event Registration & Visitor Database System",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.1",
+    "nodemailer": "^6.9.13",
+    "qrcode": "^1.5.3"
+  }
+}
